@@ -11,6 +11,11 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "wrangler": "^3.80.0"
+    "wrangler": "^4.158.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "undici": "^7.30.2"
+    }
   }
 }

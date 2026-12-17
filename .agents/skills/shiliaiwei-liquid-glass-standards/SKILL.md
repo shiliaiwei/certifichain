@@ -5,8 +5,6 @@ description: Authoritative design standard and architectural rules for Shiliaiwe
 
 # Shiliaiwei Guideline Design DNA Skill
 
-- **Primary Production URL**: https://shiliaiwei.pages.dev
-- **Cloudflare Pages Project**: `shiliaiwei`
 - **Release Version**: `v2.4.0` (Solid Liquid Glass Architecture)
 
 ---
